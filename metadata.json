@@ -1,0 +1,9 @@
+{
+  "name": "Eternity",
+  "description": "A luxury-class, ultra-smooth chatting and media app with premium aesthetics and high-end features.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
